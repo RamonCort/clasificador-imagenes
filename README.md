@@ -15,10 +15,25 @@ En esta actividad se desarrolló un modelo de clasificación de imágenes utiliz
 
 Además, se probaron **15 fotografías nuevas**. En total, se utilizaron 105 fotografías: 90 del conjunto inicial y 15 para las pruebas nuevas.
 
-## Resultados y evidencias
+### Ejemplos de clasificación
 
-- **Exactitud final:** pendiente de confirmar con el resultado real de la evaluación. La exactitud se expresa como porcentaje de 0% a 100%; no se debe registrar como 1000%.
-- **Fotos de las clases y matriz de confusión:** pendientes de agregar. Cuando estén disponibles en el repositorio, se pueden insertar aquí como imágenes.
+Las imágenes muestran una predicción del modelo para cada clase y la confianza indicada por el clasificador.
+
+| Candado (97%) | Control (100%) | Cubo (100%) |
+|---|---|---|
+| ![Clasificación de un candado](images/candado.jpg) | ![Clasificación de un control](images/control.jpg) | ![Clasificación de un cubo](images/cubo.jpg) |
+
+## Resultados
+
+La matriz de confusión registra **18 de 18 clasificaciones correctas (100% de exactitud)**: 10 candados, 2 controles y 6 cubos. Las 15 fotografías nuevas mencionadas arriba corresponden a pruebas adicionales.
+
+### Matriz de confusión
+
+![Matriz de confusión: 18 predicciones correctas](images/matriz-confusion.jpg)
+
+### Exactitud durante el entrenamiento
+
+![Curva de exactitud de entrenamiento y validación](images/exactitud.jpg)
 
 ## Datos del estudiante
 
