@@ -25,7 +25,7 @@ Las imágenes muestran una predicción del modelo para cada clase y la confianza
 
 ## Resultados
 
-La matriz de confusión registra **18 de 18 clasificaciones correctas (100% de exactitud)**: 10 candados, 2 controles y 6 cubos. Las 15 fotografías nuevas mencionadas arriba corresponden a pruebas adicionales.
+La matriz de confusión registra **18 de 18 clasificaciones correctas (100% de exactitud)**: 10 candados, 2 controles y 6 cubos. La descripción también menciona 15 fotografías nuevas; se conservan ambas cifras porque no se puede confirmar si corresponden al mismo conjunto de evaluación.
 
 ### Matriz de confusión
 
